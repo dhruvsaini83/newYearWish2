@@ -318,7 +318,7 @@ canvas {
 .sky-hint {
   position: fixed;
   left: 50%;
-  bottom: 70px;
+  bottom: 82px;
   transform: translateX(-50%);
   font-size: 0.72rem;
   letter-spacing: 0.08em;
@@ -339,7 +339,7 @@ canvas {
 .controls {
   position: fixed;
   left: 50%;
-  bottom: 16px;
+  bottom: 30px;
   transform: translateX(-50%);
   display: flex;
   align-items: center;
@@ -349,6 +349,33 @@ canvas {
   padding: 4px 2px;
   scrollbar-width: none;
   z-index: 6;
+}
+
+/* Subtle KartingCode Credit */
+.site-credit {
+  position: fixed;
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.55);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
+  white-space: nowrap;
+  z-index: 6;
+}
+
+.site-credit a {
+  color: var(--accent-bright);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-credit a:hover {
+  color: #fff;
+  border-color: var(--accent);
 }
 
 .controls::-webkit-scrollbar {
@@ -401,7 +428,7 @@ canvas {
 .theme-popover {
   position: fixed;
   left: 50%;
-  bottom: 66px;
+  bottom: 80px;
   transform: translateX(-50%);
   display: flex;
   gap: 6px;
@@ -689,7 +716,7 @@ canvas {
 
 @media (max-width: 560px) {
   .controls {
-    bottom: 12px;
+    bottom: 28px;
     justify-content: flex-start;
   }
 
@@ -699,8 +726,13 @@ canvas {
   }
 
   .sky-hint {
-    bottom: 60px;
+    bottom: 76px;
     font-size: 0.68rem;
+  }
+
+  .site-credit {
+    bottom: 6px;
+    font-size: 0.64rem;
   }
 
   .field-row {
