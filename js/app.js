@@ -332,6 +332,17 @@
     modal.hidden = true;
   }
 
+  // Floating KartingCode badge dismiss button
+  const kcBadge = document.getElementById('kc-badge');
+  const kcBadgeClose = document.getElementById('kc-badge-close');
+  if (kcBadge && kcBadgeClose) {
+    kcBadgeClose.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      kcBadge.classList.add('is-dismissed');
+    });
+  }
+
   // Initial render
   renderWish(currentWish);
   updateCountdown();
